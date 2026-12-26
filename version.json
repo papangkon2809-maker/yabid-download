@@ -1,1 +1,1 @@
-{"version":"2.2.2","notes":{"th":"แก้การเปิดแจ้งเตือนที่ไม่สำเร็จในบางเครื่อง และบอกสาเหตุชัดขึ้นเมื่อเปิดไม่ได้","en":"Improves turning on notifications on some phones, and says clearly why when it can't.","zh":"改进部分手机开启通知的问题，失败时会清楚说明原因。"}}
+{"version":"2.2.3","notes":{"th":"ขนาดตัวอักษรต่างกันชัดขึ้น ปุ่มเสริมมีขอบให้เห็นง่าย และแก้หนังตาตัวการ์ตูนที่ไม่ตรง","en":"Text sizes are clearly different, secondary buttons have outlines, and the characters' eyelids line up.","zh":"字号差别更明显，次要按钮加了边框，并修复了卡通眼皮错位。"}}
