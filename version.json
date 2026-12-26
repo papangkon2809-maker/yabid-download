@@ -1,1 +1,1 @@
-{"version":"2.2.4","notes":{"th":"แก้ลูกตาดำของตัวการ์ตูนที่หายไปหลังหนังตา","en":"Fixes characters' pupils disappearing behind their eyelids.","zh":"修复卡通人物瞳孔被眼皮遮住的问题。"}}
+{"version":"2.3.0","notes":{"th":"บิลยาวถ่ายทีละท่อนได้แล้ว แอปต่อให้และตัดบรรทัดซ้ำเอง และเตือนเมื่อตัวหนังสือในรูปเล็กไป","en":"Long bills can now be shot in sections: the app joins them, removes repeats, and warns when text is too small.","zh":"长账单可以分段拍摄：自动拼接、去掉重复行，文字太小时会提醒。"}}
