@@ -1,1 +1,1 @@
-{"version":"2.3.0","notes":{"th":"บิลยาวถ่ายทีละท่อนได้แล้ว แอปต่อให้และตัดบรรทัดซ้ำเอง และเตือนเมื่อตัวหนังสือในรูปเล็กไป","en":"Long bills can now be shot in sections: the app joins them, removes repeats, and warns when text is too small.","zh":"长账单可以分段拍摄：自动拼接、去掉重复行，文字太小时会提醒。"}}
+{"version":"2.3.1","notes":{"th":"ถ่ายบิลหลายรูปรวดเดียวแล้วสแกนทีเดียวได้เลย ไม่ต้องรอทีละรูป เลือกหลายรูปจากคลังพร้อมกันได้ด้วย","en":"Take all the photos of a long bill first, then scan them together. You can also pick several from the gallery.","zh":"长账单可以一次拍完多张再一起识别，不用逐张等待，也能从相册多选。"}}
