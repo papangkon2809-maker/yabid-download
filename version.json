@@ -1,1 +1,1 @@
-{"version":"2.2.3","notes":{"th":"ขนาดตัวอักษรต่างกันชัดขึ้น ปุ่มเสริมมีขอบให้เห็นง่าย และแก้หนังตาตัวการ์ตูนที่ไม่ตรง","en":"Text sizes are clearly different, secondary buttons have outlines, and the characters' eyelids line up.","zh":"字号差别更明显，次要按钮加了边框，并修复了卡通眼皮错位。"}}
+{"version":"2.2.4","notes":{"th":"แก้ลูกตาดำของตัวการ์ตูนที่หายไปหลังหนังตา","en":"Fixes characters' pupils disappearing behind their eyelids.","zh":"修复卡通人物瞳孔被眼皮遮住的问题。"}}
