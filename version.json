@@ -1,1 +1,1 @@
-{"version":"2.3.2","notes":{"th":"แก้การอ่านบิลซูเปอร์ที่ยอดเกิน ไม่นับยอดจ่ายผ่าน QR และขนาดแพ็กอย่าง X6 เป็นราคาแล้ว","en":"Fixes supermarket bills reading too high: QR payment lines and pack sizes like X6 are no longer counted as prices.","zh":"修复超市小票金额偏高的问题：不再把扫码付款金额和 X6 之类的包装规格当成价格。"}}
+{"version":"2.4.0","notes":{"th":"สแกนบิลเร็วขึ้น และช่วยเดาชื่อสินค้าที่อ่านเพี้ยนให้ถูก กดค้างที่รายการเพื่อเปลี่ยนกลับได้","en":"Faster bill scanning, and misread Thai item names are now corrected. Hold an item to undo a guess.","zh":"扫描更快，并会自动纠正识别错误的泰文商品名，长按项目可改回原文。"}}
